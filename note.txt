@@ -1,0 +1,11 @@
+REST API is the standard in which API is built.~
+Things to specify in your documentation =>
+Based url is the url to the  web app 
+Routes/Path
+Request method
+Authentication - like a secret key given to a user that want to use an api and they may generate it by themselves.
+Data body- the kind of data or information you want to collect from the user
+Data format - e.g text, json, url encoded
+Response codes for success, errors
+Response body for errors and for success
+REST means Representational State Transfer
