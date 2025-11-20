@@ -20,7 +20,7 @@ dotenv.config()
 
 server.use("/", express.static("./assets"));
 server.use(cors({
-    origin: "http://localhost:3000"
+    origin: "https://ecommerce-client-sand-theta.vercel.app"
 }))
 
 server.use(fileUpload({
