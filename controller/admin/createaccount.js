@@ -32,10 +32,6 @@ const createAccount = (req, res) => {
         console.log(err)
         res.status(500).json({type: "error", message: "Server error", errorMsg: err.message});
     })
-    .catch((err) => {
-        console.log(err)
-        res.status(500).json({type: "error", message: "Server error", errorMsg: err.message});
-    })
 }
 
 module.exports = createAccount;

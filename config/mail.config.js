@@ -7,7 +7,7 @@ const sendMail = (email, subject, htmlContent) => {
     let message = new SendSmtpEmail();
     message.subject = subject;
     message.htmlContent = htmlContent;
-    message.sender = {name: "Geegstack Shop", email: "qudusayomide362@gmail.com"};
+    message.sender = {name: "Geegstack Shop", email: "mikailameen2612@gmail.com"};
     message.to = [{ email }];
 
     emailAPI.sendTransacEmail(message)
